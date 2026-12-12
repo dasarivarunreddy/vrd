@@ -1,0 +1,106 @@
+media:
+  input: media
+  output: /media
+  extensions: [pdf, png, jpg, jpeg, webp]
+  rename: safe
+
+content:
+  - name: site
+    label: Site content
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: site
+        label: Profile and links
+        type: object
+        fields:
+          - { name: name, label: Display name, type: string }
+          - { name: full, label: Full legal name (footer), type: string }
+          - { name: headline, label: Headline, type: string }
+          - { name: intro, label: Intro paragraph, type: text }
+          - { name: email, label: Public email, type: string }
+          - { name: github, label: GitHub username, type: string }
+          - { name: linkedin, label: LinkedIn URL, type: string }
+          - { name: newsletter, label: LinkedIn newsletter URL, type: string }
+          - { name: domain, label: Website address, type: string }
+          - name: cvFile
+            label: CV (PDF)
+            type: file
+            options:
+              extensions: [pdf]
+          - name: researchStatus
+            label: Dissertation status
+            type: select
+            options:
+              values: [proposed, in progress, completed, published]
+      - name: about
+        label: About page text
+        type: object
+        fields:
+          - { name: journey, label: My journey, type: text }
+          - { name: goals, label: Goals, type: text }
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: slug, label: URL name (lowercase, no spaces), type: string }
+          - { name: title, type: string }
+          - { name: category, type: string }
+          - { name: status, type: string }
+          - { name: url, label: Live site or repo link, type: string }
+          - { name: summary, type: text }
+          - name: details
+            label: Case study sections
+            type: object
+            list: true
+            fields:
+              - { name: heading, type: string }
+              - { name: text, type: text }
+      - name: timeline
+        label: Education and experience
+        type: object
+        list: true
+        fields:
+          - { name: t, label: Title, type: string }
+          - { name: w, label: Where, type: string }
+          - { name: d, label: Dates, type: string }
+          - { name: n, label: Description, type: text }
+      - name: certifications
+        label: Certifications
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string }
+          - { name: issuer, type: string }
+          - { name: date, type: string }
+          - { name: url, label: Credential link, type: string }
+      - name: training
+        label: Courses and training
+        type: object
+        list: true
+        fields:
+          - { name: name, type: string }
+          - { name: issuer, type: string }
+          - { name: date, type: string }
+      - name: publication
+        label: Published paper
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: venue, label: Venue and details, type: text }
+          - { name: url, label: Link to paper, type: string }
+      - name: dissertation
+        label: MSc dissertation
+        type: object
+        fields:
+          - { name: title, type: string }
+          - { name: summary, type: text }
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - { name: group, label: Category, type: string }
+          - { name: items, label: Skills, type: string, list: true }

@@ -1,0 +1,144 @@
+{
+  "site": {
+    "domain": "https://varunreddydasari.com",
+    "name": "Varun Dasari",
+    "full": "Dasari Varun Reddy",
+    "headline": "Cybersecurity Engineer | Security Researcher | MSc Cyber Security",
+    "intro": "I'm an MSc Computer Science for Cyber Security student at Heriot-Watt University in Edinburgh, with a First Class B.Tech in Computer Science and Engineering (Cyber Security). I focus on penetration testing, vulnerability assessment and digital forensics, and I co-authored a published paper on threat data visualisation.",
+    "email": "",
+    "github": "dasarivarunreddy",
+    "linkedin": "",
+    "cvFile": "",
+    "researchStatus": "in progress",
+    "newsletter": ""
+  },
+  "about": {
+    "journey": "",
+    "goals": ""
+  },
+  "skills": [
+    {
+      "group": "Security testing",
+      "items": [
+        "Nmap",
+        "Burp Suite",
+        "Metasploit",
+        "Vulnerability assessment",
+        "Penetration testing methodology"
+      ]
+    },
+    {
+      "group": "Programming and scripting",
+      "items": [
+        "Python",
+        "C",
+        "JavaScript",
+        "Java",
+        "SQL"
+      ]
+    },
+    {
+      "group": "Systems and networking",
+      "items": [
+        "Linux",
+        "Networking fundamentals",
+        "Protocols"
+      ]
+    },
+    {
+      "group": "Application security",
+      "items": [
+        "Authentication",
+        "Authorisation",
+        "Input validation",
+        "Access control",
+        "Secure coding"
+      ]
+    },
+    {
+      "group": "Security research",
+      "items": [
+        "Threat modelling",
+        "Technical investigation",
+        "Documentation"
+      ]
+    },
+    {
+      "group": "Tools and platforms",
+      "items": [
+        "Git",
+        "GitHub"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "velkrypt",
+      "title": "Velkrypt",
+      "category": "Cybersecurity News Platform",
+      "status": "Live, in development",
+      "url": "https://velkrypt.online",
+      "summary": "A cybersecurity news website built with Next.js, Supabase and Resend and hosted on Vercel. Accounts, an admin panel, a newsletter and an automated news feed are in progress.",
+      "details": []
+    },
+    {
+      "slug": "vapt-project",
+      "title": "Vulnerability Assessment and Penetration Testing project",
+      "category": "Penetration Testing and Vulnerability Assessment",
+      "status": "Draft (details to add)",
+      "summary": "A VAPT project from my B.Tech. Scope, tools, findings and my contribution still to be added.",
+      "details": []
+    }
+  ],
+  "timeline": [
+    {
+      "t": "MSc Computer Science for Cyber Security",
+      "w": "Heriot-Watt University, Edinburgh",
+      "d": "January 2026 to present",
+      "n": "Dissertation on corrupted-file detection and recovery in digital forensics."
+    },
+    {
+      "t": "Cybersecurity Intern",
+      "w": "Hackersdaddy",
+      "d": "May 2024 to September 2024",
+      "n": "Earned the CPPT and TWPT (web application) certifications during the internship.",
+      "x": "[ADD: what you worked on]"
+    },
+    {
+      "t": "B.Tech Computer Science and Engineering (Cyber Security)",
+      "w": "CMR College of Engineering & Technology, Hyderabad",
+      "d": "Graduated July 2025",
+      "n": "First Class."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CPPT",
+      "issuer": "Hackersdaddy",
+      "date": "",
+      "url": ""
+    },
+    {
+      "name": "TWPT (web application)",
+      "issuer": "Hackersdaddy",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "training": [
+    {
+      "name": "Deloitte Australia Cyber Job Simulation",
+      "issuer": "Forage",
+      "date": "12 November 2026"
+    }
+  ],
+  "publication": {
+    "title": "Visualizing Threat Data: Enhancing Threat Intelligence Platforms",
+    "venue": "Co-authored. Presented online at the 2nd ICMREST, Chennai (March 2025) and published in the conference proceedings (DigitalXplore).",
+    "url": ""
+  },
+  "dissertation": {
+    "title": "Detecting and Classifying Corrupted Files in Digital Forensics Using Rule-Based and Machine Learning Methods",
+    "summary": "Investigates what can be recovered, fully or partially, from corrupted files in a digital forensics setting. Uses public datasets only, and ethics approval is in place."
+  }
+}
