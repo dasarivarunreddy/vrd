@@ -23,7 +23,7 @@ jobs:
       - name: Fetch Medium posts
         run: node scripts/fetch-medium.mjs
         env:
-          MEDIUM_USER: YOUR_MEDIUM_USERNAME
+          MEDIUM_USER: varunreddydasari8658
 
       - name: Commit if changed
         run: |
