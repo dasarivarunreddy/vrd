@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "title": "TryHackMe — Advent of Cyber 2024: Day 2 Writeup",
+    "url": "https://medium.com/@varunreddydasari8658/tryhackme-advent-of-cyber-2024-day-2-writeup-a6505037dc44",
+    "date": "2024-12-16T14:21:14.000Z",
+    "tags": [
+      "cybersecurity",
+      "forensics",
+      "digital-marketing",
+      "cyberattack",
+      "awareness"
+    ],
+    "summary": "TryHackMe — Advent of Cyber 2024: Day 2 Writeup It’s the most wonderful time of the year again, and it’s also the most stressful day for Wareville’s Security Operations Center (SOC) team. Despite the overwhelming alerts …",
+    "minutes": 5
+  },
+  {
+    "title": "TryHackMe — Advent of Cyber 2024: Day 1 Writeup",
+    "url": "https://medium.com/@varunreddydasari8658/tryhackme-advent-of-cyber-2024-day-1-writeup-8cf8a56a8d54",
+    "date": "2024-12-16T14:18:05.000Z",
+    "tags": [
+      "cybersecurity",
+      "digital",
+      "digital-marketing",
+      "tryhackme",
+      "forensics"
+    ],
+    "summary": "TryHackMe — Advent of Cyber 2024: Day 1 Writeup Hello and welcome to TryHackMe’s Advent of Cyber 2024! For the first day, to kick things off, we have this challenge: A purple teaming challenge revolving around OPSEC. Let…",
+    "minutes": 1
+  },
+  {
+    "title": "Cluster hardening TryHackMe",
+    "url": "https://medium.com/@varunreddydasari8658/cluster-hardening-tryhackme-ce6c98e5b258",
+    "date": "2024-12-08T12:25:38.000Z",
+    "tags": [
+      "hacking",
+      "digital-marketing",
+      "cybersecurity",
+      "tryhackme",
+      "ctf-writeup"
+    ],
+    "summary": "Learn initial security considerations when creating a Kubernetes cluster. Task1 Introduction Calling all Kubernetes users and aspiring DevSecOps engineers! You’re familiar with Kubernetes, the concepts, the architecture,…",
+    "minutes": 2
+  },
+  {
+    "title": "The Role AI in Cybersecurity: A Game Changer in the Fight Against Threats",
+    "url": "https://medium.com/@varunreddydasari8658/the-role-ai-in-cybersecurity-a-game-changer-in-the-fight-against-threats-d1c9489c75f4",
+    "date": "2024-12-01T13:55:41.000Z",
+    "tags": [
+      "artificial-intelligence",
+      "machine-learning",
+      "marketing",
+      "cybersecurity",
+      "digital-marketing"
+    ],
+    "summary": "Role of AI in CyberSecurity In view of the conspicuous increase in cyber threats and attacks, organizations today are incorporating artificial intelligence within their business outlines to enhance their cybersecurity fr…",
+    "minutes": 3
+  },
+  {
+    "title": "TryHackMe | SOC Fundamentals |",
+    "url": "https://medium.com/@varunreddydasari8658/tryhackme-soc-fundamentals-e5f3148e5257",
+    "date": "2024-12-01T13:50:47.000Z",
+    "tags": [
+      "cybersecurity",
+      "networking",
+      "cybersecurity-awareness",
+      "personal-development",
+      "network-security"
+    ],
+    "summary": "Learn about the SOC team and their processes Find the Room here : https://tryhackme.com/r/room/socfundamentals TryHack Me | SOC Fundamentals | WriteUp Task 1 Introduction to SOC What does the term SOC stand for? Security…",
+    "minutes": 1
+  },
+  {
+    "title": "BurpGPT - ChatGPT Powered Automated Vulnerability Detection Tool.",
+    "url": "https://medium.com/@varunreddydasari8658/burpgpt-chatgpt-powered-automated-vulnerability-detection-tool-6ca7cc522c1a",
+    "date": "2023-09-14T16:38:08.000Z",
+    "tags": [
+      "film",
+      "venture-capital",
+      "cybersecurity",
+      "space",
+      "sports"
+    ],
+    "summary": "BurpGPT - ChatGPT Powered Automated Vulnerability Detection Tool. A New ChatGPT-powered Vulnerability detection Tool called \"BurpGPT\",which helps the security researchers to detect the vulnerabilities that traditional sc…",
+    "minutes": 2
+  }
+]
